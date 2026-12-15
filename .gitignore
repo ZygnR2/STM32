@@ -1,0 +1,22 @@
+# Carpetas de compilación de Keil
+Objects/
+Listings/
+DebugConfig/
+RTE/
+
+# Archivos temporales de compilación
+*.o
+*.d
+*.axf
+*.crf
+*.dep
+*.lst
+*.map
+*.htm
+*.iex
+*.lnp
+*.sct
+
+# Archivos de configuración personal de Keil
+*.uvguix.*
+*.uvoptx

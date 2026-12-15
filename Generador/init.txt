@@ -1,0 +1,14 @@
+void SystemInit(void)
+{
+    int a = 0;
+    RCC->CR |= 0x10000;
+    while (!(RCC->CR & 0x20000));
+    RCC->APB1ENR = 0x10000000;
+    RCC->CFGR = 0x00009400;
+    RCC->PLLCFGR = 0x07405408;
+    RCC->CR |= 0x01000000;
+    while (!(RCC->CR & 0x02000000));
+    FLASH->ACR = 0x00000605;
+    RCC->CFGR |= 2;
+    for (a = 0; a <= 500; a++);
+}
